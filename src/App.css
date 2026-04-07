@@ -1,38 +1,69 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.app-container {
+  padding: 40px;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search-container input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 6px;
+  border: none;
 }
+
+.search-container button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+.weather-box {
+  margin-top: 30px;
+  padding: 20px;
+  background: #222;
+  border-radius: 10px;
+  display: inline-block;
+}
+.app-container {
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  transition: background 0.6s ease;
+}
+
+/* ☀️ Sol */
+.app-sun {
+  background: linear-gradient(to bottom, #ffcc33, #ff9900);
+}
+
+/* 🌧️ Regn */
+.app-rain {
+  background: linear-gradient(to bottom, #4a90e2, #1f3b73);
+}
+
+/* ❄️ Snø */
+.app-snow {
+  background: linear-gradient(to bottom, #e0f7ff, #b3e5fc);
+  color: black;
+}
+
+/* ☁️ Skyet */
+.app-cloud {
+  background: linear-gradient(to bottom, #cccccc, #888888);
+}
+
+/* 🌑 Default */
+.app-default {
+  background: #111;
+}
+
