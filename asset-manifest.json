@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Vaerapp/static/css/main.b6d282c8.css",
+    "main.js": "/Vaerapp/static/js/main.bcf36993.js",
+    "index.html": "/Vaerapp/index.html",
+    "main.b6d282c8.css.map": "/Vaerapp/static/css/main.b6d282c8.css.map",
+    "main.bcf36993.js.map": "/Vaerapp/static/js/main.bcf36993.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6d282c8.css",
+    "static/js/main.bcf36993.js"
+  ]
+}
